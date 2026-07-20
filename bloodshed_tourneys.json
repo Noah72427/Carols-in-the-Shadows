@@ -1,6 +1,6 @@
 {
 	"Name": "BloodshedTourneys S2",
-	"Version": 1784510576,
+	"Version": 1784510646,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -712,6 +712,7 @@
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [
+				"8",
 				"107",
 				"112"
 			],
