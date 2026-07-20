@@ -1,6 +1,6 @@
-
+{
 	"Name": "BloodshedTourneys S2",
-	"Version": 1783740190,
+	"Version": 1784510576,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -220,6 +220,7 @@
 				"50",
 				"54",
 				"57",
+				"65",
 				"67",
 				"69",
 				"76",
@@ -710,7 +711,10 @@
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedPerks": [
+				"107",
+				"112"
+			],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
