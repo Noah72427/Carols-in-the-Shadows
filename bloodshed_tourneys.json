@@ -1,6 +1,6 @@
 {
-	"Name": "BloodshedTourneys S2",
-	"Version": 1784510646,
+	"Name": "Carols in the Shadows",
+	"Version": 1796355047,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -10,56 +10,46 @@
 				"306",
 				"0",
 				"285",
-				"5",
 				"6",
 				"52",
-				"7",
-				"258",
-				"15",
+				"13",
 				"16",
 				"17",
 				"18",
 				"247",
 				"19",
+				"318",
 				"20",
 				"73",
 				"22",
 				"25",
 				"60",
 				"301",
-				"28",
 				"288",
 				"312",
 				"33",
 				"108",
-				"43",
 				"303",
-				"268",
 				"267",
 				"46",
-				"49",
-				"262",
+				"55",
 				"56",
-				"274",
-				"252",
 				"59",
-				"289",
 				"62",
-				"313",
 				"66",
 				"269",
 				"74",
-				"295",
 				"77",
 				"79",
-				"81",
+				"85",
 				"86",
-				"87",
+				"88",
 				"89",
 				"90",
+				"96",
 				"99",
 				"103",
-				"275",
+				"325",
 				"105",
 				"109",
 				"263",
@@ -69,31 +59,24 @@
 				"122",
 				"304",
 				"254",
-				"314",
 				"130"
 			],
 			"KillerIndvPerkBans": [
 				"131",
 				"133",
-				"270",
 				"134",
 				"136",
-				"245",
 				"138",
+				"139",
 				"140",
+				"315",
 				"147",
-				"144",
 				"149",
 				"150",
 				"153",
 				"155",
-				"163",
 				"165",
-				"244",
-				"167",
 				"168",
-				"283",
-				"171",
 				"174",
 				"175",
 				"299",
@@ -101,36 +84,31 @@
 				"178",
 				"180",
 				"183",
-				"243",
 				"264",
 				"265",
 				"188",
+				"322",
 				"194",
 				"256",
+				"323",
 				"195",
-				"198",
 				"199",
 				"271",
 				"204",
 				"278",
 				"205",
-				"208",
 				"284",
 				"211",
-				"212",
 				"214",
 				"216",
-				"218",
-				"272",
 				"209",
 				"223",
-				"311",
-				"225",
 				"227",
 				"231",
 				"232",
 				"235",
 				"238",
+				"250",
 				"293",
 				"257",
 				"242"
@@ -141,29 +119,28 @@
 					"80"
 				],
 				[
-					"78",
-					"36"
-				],
-				[
 					"67",
 					"76"
+				],
+				[
+					"78",
+					"36"
 				]
 			],
-			"KillerComboPerkBans": [
-				[
-					"159",
-					"226"
-				]
-			]
+			"KillerComboPerkBans": []
 		},
 		{
 			"Name": "1",
 			"SurvivorIndvPerkBans": [],
 			"KillerIndvPerkBans": [
 				"132",
+				"244",
 				"170",
+				"171",
+				"173",
+				"317",
 				"151",
-				"226"
+				"218"
 			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": [
@@ -183,18 +160,19 @@
 				"76",
 				"80",
 				"89",
-				"96",
-				"296",
 				"102",
+				"275",
 				"109",
-				"121",
-				"124",
 				"127",
 				"128",
 				"36"
 			],
 			"KillerIndvPerkBans": [
-				"170"
+				"244",
+				"170",
+				"171",
+				"173",
+				"317"
 			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": [
@@ -207,6 +185,8 @@
 		{
 			"Name": "3",
 			"SurvivorIndvPerkBans": [
+				"1",
+				"7",
 				"21",
 				"24",
 				"273",
@@ -220,16 +200,15 @@
 				"50",
 				"54",
 				"57",
-				"65",
-				"67",
+				"289",
 				"69",
 				"76",
 				"80",
 				"89",
-				"96",
 				"296",
 				"92",
 				"102",
+				"275",
 				"109",
 				"110",
 				"121",
@@ -238,7 +217,11 @@
 				"128",
 				"36"
 			],
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"244",
+				"171",
+				"173"
+			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": [
 				[
@@ -252,6 +235,8 @@
 			"SurvivorIndvPerkBans": [
 				"1",
 				"3",
+				"5",
+				"7",
 				"300",
 				"8",
 				"21",
@@ -262,38 +247,43 @@
 				"38",
 				"39",
 				"279",
+				"43",
 				"280",
 				"44",
 				"261",
-				"308",
 				"50",
 				"54",
 				"57",
+				"289",
 				"61",
 				"65",
 				"67",
 				"69",
-				"72",
+				"70",
 				"76",
+				"79",
 				"80",
+				"84",
 				"89",
-				"95",
-				"96",
 				"296",
 				"92",
 				"102",
+				"275",
 				"107",
 				"109",
 				"110",
 				"112",
-				"253",
 				"121",
 				"124",
+				"126",
 				"127",
 				"128",
 				"36"
 			],
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"244",
+				"171"
+			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
 		},
@@ -302,52 +292,55 @@
 			"SurvivorIndvPerkBans": [
 				"1",
 				"3",
+				"5",
+				"7",
 				"300",
 				"8",
+				"9",
 				"21",
+				"22",
 				"24",
 				"246",
-				"27",
 				"273",
 				"34",
+				"37",
 				"38",
 				"39",
 				"279",
+				"43",
 				"280",
 				"44",
-				"267",
 				"261",
-				"308",
+				"307",
 				"50",
+				"51",
+				"53",
 				"54",
-				"56",
 				"57",
+				"289",
 				"61",
-				"64",
 				"65",
 				"67",
 				"69",
-				"72",
+				"70",
 				"76",
+				"79",
 				"80",
-				"85",
-				"281",
+				"84",
 				"89",
 				"95",
-				"96",
 				"296",
-				"97",
 				"92",
 				"102",
+				"275",
 				"107",
 				"109",
 				"110",
-				"111",
 				"112",
-				"253",
-				"118",
+				"120",
 				"121",
 				"124",
+				"126",
 				"127",
 				"128",
 				"36"
@@ -360,26 +353,23 @@
 	"KillerOverride": [
 		{
 			"Name": "The Trapper",
-			"KillerNotes": "Ban addon combination: Iridescent Stone + Bloody Coil",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
 				"20",
-				"32",
-				"33"
+				"52",
+				"49"
 			],
 			"BalanceTiers": [
-				0,
-				5
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				5
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
-				"37",
 				"125"
 			],
 			"SurvivorComboPerkBans": [],
@@ -390,8 +380,7 @@
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
 			"ItemWhitelist": [
-				5,
-				0
+				5
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -422,13 +411,13 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
 				1,
 				2,
-				5
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
@@ -436,9 +425,9 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8",
-				"54",
-				"55"
+				"5",
+				"20",
+				"49"
 			],
 			"BalanceTiers": [
 				0,
@@ -459,8 +448,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				37,
-				39
+				37
 			],
 			"ItemWhitelist": [
 				0,
@@ -495,36 +483,30 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Hillbilly",
-			"KillerNotes": "Banned Addon Combination: Iridescent Engravings + Tuned Carburetor ",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"6",
-				"10",
-				"52"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				1
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				1
+				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"181"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"38",
@@ -540,38 +522,19 @@
 			"IndividualAddonBans": [
 				54
 			],
-			"ItemWhitelist": [
-				0,
-				5,
-				10,
-				15
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
-					"Addons": [
-						0,
-						1,
-						2,
-						11
-					]
+					"Addons": []
 				},
 				"Toolbox": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Key": {
 					"Addons": []
@@ -583,24 +546,17 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Nurse",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"16",
-				"21",
-				"33"
+				"1",
+				"52",
+				"49"
 			],
 			"BalanceTiers": [
 				0,
@@ -612,29 +568,21 @@
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [
-				"181",
-				"220",
-				"297"
+				"220"
 			],
-			"KillerComboPerkBans": [
-				[
-					"160",
-					"210"
-				]
-			],
+			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
+			"AddonTiersBanned": [
+				4
+			],
 			"IndividualAddonBans": [
 				70,
-				75,
-				76,
-				78,
-				79
+				76
 			],
 			"ItemWhitelist": [
 				0,
@@ -656,8 +604,6 @@
 				},
 				"Med-Kit": {
 					"Addons": [
-						0,
-						1,
 						2,
 						11
 					]
@@ -680,102 +626,21 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				3,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Shape",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"20",
-				"22",
-				"32"
-			],
-			"BalanceTiers": [
-				0,
-				3
-			],
-			"SurvivorBalanceTiers": [
-				0,
-				3
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [
-				"8",
-				"107",
-				"112"
-			],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				99,
-				94,
-				98,
-				96
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": []
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
-		},
-		{
-			"Name": "The Hag",
-			"KillerNotes": "",
-			"IsDisabled": false,
-			"Map": [
-				"20",
-				"32",
-				"34"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -793,27 +658,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				104,
-				109,
-				118,
-				119
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -831,24 +683,68 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Hag",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
 			],
-			"KillerOfferings": [
-				5
-			]
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Doctor",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"9",
-				"54",
-				"56"
+				"0",
+				"2",
+				"34"
 			],
 			"BalanceTiers": [
 				0,
@@ -871,11 +767,6 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				125,
-				129,
-				130,
-				132,
-				134,
 				138,
 				139
 			],
@@ -912,13 +803,13 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
@@ -926,9 +817,9 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"0",
-				"28",
-				"33"
+				"31",
+				"49",
+				"35"
 			],
 			"BalanceTiers": [
 				0,
@@ -949,14 +840,11 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				799,
-				155,
-				157,
 				158
 			],
 			"ItemWhitelist": [
-				5,
-				0
+				0,
+				5
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -987,63 +875,46 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Cannibal",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"12",
-				"13",
-				"54"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				5
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				5
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"307",
-				"53"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				174
-			],
-			"ItemWhitelist": [
-				5,
-				0
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -1061,32 +932,21 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Nightmare",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"8",
-				"20",
-				"33"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1098,29 +958,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				189,
-				193,
-				195,
-				196,
-				197,
-				198
-			],
-			"ItemWhitelist": [
-				5,
-				0
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -1138,70 +983,40 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Pig",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"20",
-				"32",
-				"34"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				4
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				4
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"37",
-				"125"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				208,
-				211,
-				213,
-				214,
-				216,
-				217,
-				218
-			],
-			"ItemWhitelist": [
-				5,
-				0
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -1219,24 +1034,17 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Clown",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"5",
-				"19",
-				"54"
+				"16",
+				"31",
+				"53"
 			],
 			"BalanceTiers": [
 				0,
@@ -1247,11 +1055,11 @@
 				3
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"215"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"112"
+			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -1259,13 +1067,14 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				235,
 				237,
-				238
+				238,
+				224,
+				235
 			],
 			"ItemWhitelist": [
-				5,
-				0
+				0,
+				5
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -1296,13 +1105,13 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
@@ -1310,9 +1119,9 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"0",
-				"8",
-				"54"
+				"1",
+				"31",
+				"52"
 			],
 			"BalanceTiers": [
 				0,
@@ -1323,42 +1132,28 @@
 				1
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"157"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
-				"246",
 				"38",
 				"58",
-				"63",
-				"67",
-				"78",
+				"68",
 				"80",
-				"115",
-				"124",
-				"127"
+				"36"
 			],
-			"SurvivorComboPerkBans": [
-				[
-					"10",
-					"102"
-				]
-			],
+			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				253,
-				256,
-				257,
-				258
+			"AddonTiersBanned": [
+				3,
+				4
 			],
+			"IndividualAddonBans": [],
 			"ItemWhitelist": [
-				5,
 				0,
+				5,
 				10,
 				15
 			],
@@ -1376,8 +1171,6 @@
 				},
 				"Med-Kit": {
 					"Addons": [
-						0,
-						1,
 						2,
 						11
 					]
@@ -1400,13 +1193,13 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
@@ -1414,17 +1207,17 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"9",
-				"12",
-				"28"
+				"8",
+				"49",
+				"56"
 			],
 			"BalanceTiers": [
 				0,
-				5
+				4
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				5
+				4
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1436,11 +1229,7 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				271,
-				273,
-				278
-			],
+			"IndividualAddonBans": [],
 			"ItemWhitelist": [
 				0,
 				5
@@ -1474,31 +1263,27 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Plague",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"34",
-				"47",
-				"41"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1510,18 +1295,8 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				290,
-				293,
-				297,
-				298,
-				279,
-				280
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -1545,24 +1320,17 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Ghost Face",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
+				"15",
 				"20",
-				"32",
-				"34"
+				"52"
 			],
 			"BalanceTiers": [
 				0,
@@ -1575,10 +1343,7 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"37",
-				"125"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -1586,9 +1351,6 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				306,
-				313,
-				314,
 				318
 			],
 			"ItemWhitelist": [
@@ -1624,31 +1386,27 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Demogorgon",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"4",
-				"8",
-				"16"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1660,28 +1418,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				319,
-				328,
-				330,
-				337,
-				338
-			],
-			"ItemWhitelist": [
-				5,
-				0
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -1699,96 +1443,16 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Oni",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"42",
-				"6",
-				"47"
-			],
-			"BalanceTiers": [
-				0,
-				3
-			],
-			"SurvivorBalanceTiers": [
-				0,
-				3
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				357,
-				358
-			],
-			"ItemWhitelist": [
-				5,
-				0
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": []
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
-		},
-		{
-			"Name": "The Deathslinger",
-			"KillerNotes": "",
-			"IsDisabled": false,
-			"Map": [
-				"4",
-				"8",
+				"9",
+				"49",
 				"33"
 			],
 			"BalanceTiers": [
@@ -1802,9 +1466,7 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"112"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -1812,10 +1474,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				361,
-				374,
-				377,
-				378
+				358
 			],
 			"ItemWhitelist": [
 				0,
@@ -1850,31 +1509,27 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
-			"Name": "The Executioner",
+			"Name": "The Deathslinger",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"4",
-				"5",
-				"29"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -1886,30 +1541,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				384,
-				390,
-				391,
-				392,
-				393,
-				397,
-				398
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -1927,24 +1566,68 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Executioner",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
 			],
-			"KillerOfferings": [
-				5
-			]
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": true,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Blight",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"45",
 				"6",
-				"37"
+				"31",
+				"52"
 			],
 			"BalanceTiers": [
 				0,
@@ -1956,15 +1639,10 @@
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [
-				"181",
+				"142",
 				"220"
 			],
-			"KillerComboPerkBans": [
-				[
-					"160",
-					"210"
-				]
-			],
+			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -1995,7 +1673,7 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				9,
+				10,
 				15
 			],
 			"AddonWhitelist": {
@@ -2012,8 +1690,6 @@
 				},
 				"Med-Kit": {
 					"Addons": [
-						0,
-						1,
 						2,
 						11
 					]
@@ -2036,77 +1712,46 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Twins",
-			"KillerNotes": "Allowed one Camping Aid-Kit",
-			"IsDisabled": false,
+			"KillerNotes": "",
+			"IsDisabled": true,
 			"Map": [
-				"4",
-				"5",
-				"28"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				2
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				2
+				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"181"
-			],
-			"KillerComboPerkBans": [
-				[
-					"160",
-					"210"
-				]
-			],
-			"SurvivorIndvPerkBans": [
-				"21",
-				"39",
-				"44",
-				"308",
-				"61"
-			],
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				428,
-				433,
-				434,
-				438
-			],
-			"ItemWhitelist": [
-				0,
-				5,
-				7
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2124,24 +1769,17 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Trickster",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"12",
-				"49",
-				"33"
+				"8",
+				"9",
+				"49"
 			],
 			"BalanceTiers": [
 				0,
@@ -2152,9 +1790,7 @@
 				3
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"132"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -2164,12 +1800,9 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				445,
-				449,
 				453,
 				456,
-				457,
-				458
+				457
 			],
 			"ItemWhitelist": [
 				0,
@@ -2204,67 +1837,46 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Nemesis",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"1",
-				"9",
-				"47"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"307",
-				"65"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				460,
-				474,
-				475,
-				477,
-				478
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2282,70 +1894,40 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Cenobite",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"0",
-				"16",
-				"54",
-				"47"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				4
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				4
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"26",
-				"101",
-				"53"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				482,
-				489,
-				496,
-				497,
-				498
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2363,24 +1945,17 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Artist",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"4",
+				"42",
 				"5",
-				"47"
+				"53"
 			],
 			"BalanceTiers": [
 				0,
@@ -2391,18 +1966,9 @@
 				3
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"132"
-			],
-			"KillerComboPerkBans": [
-				[
-					"181",
-					"184"
-				]
-			],
-			"SurvivorIndvPerkBans": [
-				"112"
-			],
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -2410,10 +1976,6 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				503,
-				504,
-				510,
-				513,
 				515,
 				518
 			],
@@ -2450,102 +2012,21 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Onryo",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"20",
-				"28",
-				"34"
-			],
-			"BalanceTiers": [
-				0,
-				5
-			],
-			"SurvivorBalanceTiers": [
-				0,
-				5
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"37",
-				"125"
-			],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				531,
-				535,
-				536,
-				537,
-				538
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": []
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
-		},
-		{
-			"Name": "The Dredge",
-			"KillerNotes": "Allowed One Camping Aid-kit",
-			"IsDisabled": false,
-			"Map": [
-				"32",
-				"34",
-				"36"
+				0
 			],
 			"BalanceTiers": [
 				0
@@ -2563,12 +2044,65 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Dredge",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"20",
+				"32",
+				"34"
+			],
+			"BalanceTiers": [
+				0,
+				5
+			],
+			"SurvivorBalanceTiers": [
+				0,
+				5
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				541,
 				548,
 				554,
 				555,
-				556,
 				557,
 				558
 			],
@@ -2606,193 +2140,32 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Mastermind",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"42",
-				"14",
-				"49"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				575,
-				576,
-				577,
-				578
-			],
-			"ItemWhitelist": [
-				5,
-				0
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": []
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
-		},
-		{
-			"Name": "The Knight",
-			"KillerNotes": "",
-			"IsDisabled": false,
-			"Map": [
-				"1",
-				"2",
-				"44"
-			],
-			"BalanceTiers": [
-				0,
-				4
-			],
-			"SurvivorBalanceTiers": [
-				0,
-				4
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"37",
-				"125"
-			],
-			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
-			"SurvivorWhitelistedComboPerks": [],
-			"KillerWhitelistedPerks": [],
-			"KillerWhitelistedComboPerks": [],
-			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				595,
-				594,
-				593,
-				598,
-				597
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
-			"AddonWhitelist": {
-				"Firecracker": {
-					"Addons": []
-				},
-				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
-				},
-				"Med-Kit": {
-					"Addons": []
-				},
-				"Toolbox": {
-					"Addons": []
-				},
-				"Key": {
-					"Addons": []
-				},
-				"Map": {
-					"Addons": []
-				},
-				"Fog Vial": {
-					"Addons": []
-				}
-			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
-		},
-		{
-			"Name": "The Skull Merchant",
-			"KillerNotes": "",
-			"IsDisabled": false,
-			"Map": [
-				"9",
-				"14",
-				"20"
-			],
-			"BalanceTiers": [
-				0,
-				5
-			],
-			"SurvivorBalanceTiers": [
-				0,
-				5
-			],
-			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"37",
-				"125"
-			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -2800,21 +2173,13 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2832,42 +2197,134 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Knight",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
 			],
-			"KillerOfferings": [
-				5
-			]
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Skull Merchant",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Singularity",
-			"KillerNotes": "Allowed One Camping Aid-Kit",
+			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"14",
-				"31",
-				"47"
+				"1",
+				"5",
+				"49"
 			],
 			"BalanceTiers": [
 				0,
-				2
+				3
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				2
+				3
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [
-				"297"
+				"317"
 			],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"21",
-				"44"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -2875,15 +2332,16 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
+				628,
 				636,
 				635,
 				638,
 				637
 			],
 			"ItemWhitelist": [
+				7,
 				0,
-				5,
-				7
+				5
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -2914,66 +2372,46 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Xenomorph",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"9",
-				"33",
-				"34"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"112"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				650,
-				655,
-				653,
-				658,
-				657
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -2991,32 +2429,25 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Good Guy",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"10",
-				"20",
+				"43",
+				"52",
 				"49"
 			],
 			"BalanceTiers": [
 				0,
-				3
+				2
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				3
+				2
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3029,11 +2460,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				662,
-				668,
-				671,
-				672,
-				674
+				671
 			],
 			"ItemWhitelist": [
 				0,
@@ -3068,67 +2495,46 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The Unknown",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"12",
-				"49",
-				"54"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"65"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				681,
-				683,
-				688,
-				693,
-				697,
-				698
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3146,32 +2552,21 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Lich",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"0",
-				"42",
-				"33"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3183,30 +2578,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				704,
-				707,
-				712,
-				713,
-				716,
-				717,
-				718
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3224,83 +2603,40 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Dark Lord",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"2",
-				"46",
-				"41"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				2
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				2
+				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"132"
-			],
-			"KillerComboPerkBans": [
-				[
-					"210",
-					"297"
-				],
-				[
-					"160",
-					"297"
-				]
-			],
-			"SurvivorIndvPerkBans": [
-				"21",
-				"44"
-			],
-			"SurvivorComboPerkBans": [
-				[
-					"246",
-					"58"
-				]
-			],
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				735,
-				736,
-				738,
-				733
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3318,32 +2654,21 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Houndmaster",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"0",
-				"2",
-				"42"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3355,30 +2680,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				747,
-				748,
-				750,
-				751,
-				754,
-				757,
-				758
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3396,39 +2705,24 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Ghoul",
-			"KillerNotes": "Allowed: Camping Aid-kit + brown addons",
-			"IsDisabled": false,
+			"KillerNotes": "",
+			"IsDisabled": true,
 			"Map": [
-				"42",
-				"31",
-				"49"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				2,
-				4
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				2
+				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"220",
-				"297"
-			],
+			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -3437,27 +2731,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				772,
-				773,
-				775,
-				778
-			],
-			"ItemWhitelist": [
-				0,
-				5,
-				7
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3475,32 +2756,21 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Animatronic",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
-				"8",
-				"49",
-				"34"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				3
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				3
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -3512,31 +2782,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				788,
-				789,
-				792,
-				793,
-				794,
-				796,
-				797,
-				798
-			],
-			"ItemWhitelist": [
-				0,
-				5
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3554,38 +2807,32 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				4,
-				5
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Krasue",
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"42",
-				"8",
-				"9"
+				"31",
+				"52",
+				"49"
 			],
 			"BalanceTiers": [
 				0,
-				2
+				3
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				2
+				3
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"70"
+			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -3593,7 +2840,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				813,
+				812,
 				817,
 				818
 			],
@@ -3630,40 +2877,31 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		},
 		{
 			"Name": "The First",
-			"KillerNotes": "Allowed: One Camping Aid-Kit",
-			"IsDisabled": false,
+			"KillerNotes": "",
+			"IsDisabled": true,
 			"Map": [
-				"2",
-				"8",
-				"28"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				2
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				2
+				0
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [
-				[
-					"160",
-					"210"
-				]
-			],
+			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -3671,33 +2909,14 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [
-				824,
-				823,
-				825,
-				832,
-				829,
-				834,
-				836,
-				837,
-				838
-			],
-			"ItemWhitelist": [
-				0,
-				5,
-				7
-			],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": [
-						1,
-						2,
-						3,
-						4
-					]
+					"Addons": []
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3715,43 +2934,25 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [
-				0,
-				1,
-				2,
-				5
-			],
-			"KillerOfferings": [
-				4
-			]
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		},
 		{
 			"Name": "The Slasher",
-			"KillerNotes": "Allowed: One Camping Aid-Kit",
-			"IsDisabled": false,
+			"KillerNotes": "",
+			"IsDisabled": true,
 			"Map": [
-				"1",
-				"7",
-				"21"
+				0
 			],
 			"BalanceTiers": [
-				0,
-				2
+				0
 			],
 			"SurvivorBalanceTiers": [
-				0,
-				2
+				0
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [
-				"181"
-			],
-			"KillerComboPerkBans": [
-				[
-					"160",
-					"210"
-				]
-			],
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -3759,17 +2960,122 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"0",
+				"44",
+				"8"
+			],
+			"BalanceTiers": [
+				0,
+				3
+			],
+			"SurvivorBalanceTiers": [
+				0,
+				3
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"65"
+			],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
-				844,
-				845,
-				851,
-				852,
-				855
+				889,
+				892,
+				895
 			],
 			"ItemWhitelist": [
 				0,
-				5,
-				7
+				5
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -3800,13 +3106,13 @@
 				}
 			},
 			"SurvivorOfferings": [
-				0,
-				1,
 				2,
-				5
+				5,
+				18
 			],
 			"KillerOfferings": [
-				5
+				0,
+				1
 			]
 		}
 	]
