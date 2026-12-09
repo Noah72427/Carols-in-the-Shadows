@@ -1,6 +1,6 @@
 {
 	"Name": "Carols in the Shadows",
-	"Version": 1796355047,
+	"Version": 1796845388,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -511,6 +511,7 @@
 			"SurvivorIndvPerkBans": [
 				"38",
 				"80",
+				"275",
 				"36"
 			],
 			"SurvivorComboPerkBans": [],
@@ -1139,6 +1140,7 @@
 				"58",
 				"68",
 				"80",
+				"275",
 				"36"
 			],
 			"SurvivorComboPerkBans": [],
